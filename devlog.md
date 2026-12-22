@@ -75,3 +75,4 @@ appends a new dated entry here.
 
 ## 2026-12-22
 - Homepage rewritten at Emma's word: the "manage like a game" and "the UI's whole job is context management" pitch came off (she says context management "didn't really work that well in practice"). It now leads with a workforce of AI agents, the three roles (servant, task agent, manager) and what is available today (CleanVibe, CleanVibe Organizer at $10 a month). The mailing-list form stays, on the same Google Form, without the "early access in waves" claim. The tagline test was changed to match the new pitch.
+- /funnel/: its sign-up section is now a plain mailing list too, with no "early access in waves" claim. Same Google Form.
