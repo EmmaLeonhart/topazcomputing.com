@@ -14,13 +14,17 @@ def test_cname_is_topazcomputing():
 
 
 def test_index_has_brand_and_agentic_tagline():
-    # Root pivoted 2026-07-21: the agentic product leads; the differentiable
-    # pitch moved to /funnel (test below).
+    # 2026-12-22, at Emma's word: the game / context-management pitch came off;
+    # the page leads with the agent workforce, its three roles and real products.
     html = read("index.html")
     assert "Topaz" in html
     assert "Topaz&nbsp;Computing" in html or "Topaz Computing" in html
-    assert "AI employees" in html
-    assert "context management" in html
+    assert "workforce of AI" in html
+    for role in ("A servant", "A task agent", "A manager"):
+        assert role in html
+    assert "https://cleanvibe.topazcomputing.com" in html
+    assert "/cleanvibe/buy" not in html  # each visit there opens a checkout session
+    assert "context management" not in html and "like a game" not in html
 
 
 def test_funnel_carries_differentiable_pitch():
